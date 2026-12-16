@@ -1,0 +1,6 @@
+{
+  "name": "RF Pulse",
+  "description": "Cellular RF network scanner and drive-test logger for 5G NR and 4G LTE telemetry with Dual-SIM support and CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

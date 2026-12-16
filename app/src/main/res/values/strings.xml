@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">RF Pulse</string>
+    <string name="screen_serving_cell">Serving Cell</string>
+    <string name="screen_rf_scanner">RF Scanner</string>
+    <string name="screen_neighboring_cells">Neighboring Cells</string>
+    <string name="permission_title">Precise Location &amp; Phone Access Required</string>
+    <string name="permission_rationale">Android requires Precise Location and Phone State permissions to read real 5G NR / 4G LTE modem cell tower telemetry and GPS coordinates.</string>
+    <string name="grant_permissions">Grant Permissions</string>
+    <string name="location_off_title">Device Location Service is Off</string>
+    <string name="location_off_rationale">Android blocks TelephonyManager cell tower readings when device Location is turned off. Enable Location to scan live cellular signals.</string>
+    <string name="enable_location">Enable Location</string>
+</resources>
